@@ -1,9 +1,9 @@
 /* IDENTIDADE: edite aqui. Para fontes próprias, adicione @font-face.
    As fontes locais funcionam sem downloads ou dependências externas. */
 :root{
-  --bg:#fcfaf7;--surface:#f0ebe3;--ink:#302820;--muted:#685c51;
-  --brand:#493226;--brand-hover:#332319;--accent:#a17b45;
-  --line:#ded5c9;--on-brand:#fffdfa;
+  --bg:#111111;--surface:#1c1c1c;--ink:#f5f2e9;--muted:#c1bdb3;
+  --brand:#d6b86c;--brand-hover:#e6cc8c;--accent:#bfa15d;
+  --line:#474237;--on-brand:#111111;
   --font-title:Georgia,'Times New Roman',serif;
   --font-body:'Segoe UI',Arial,sans-serif;
   --width:1240px;--gutter:clamp(22px,5vw,80px);
@@ -28,7 +28,7 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .body-copy{color:var(--muted);max-width:46ch}
 .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:13px 22px;background:var(--brand);color:var(--on-brand);border:1px solid var(--brand);text-decoration:none;font-size:14px;font-weight:600;line-height:1.35}
 .button:hover{background:var(--brand-hover);border-color:var(--brand-hover)}
-.skip{position:fixed;top:12px;left:12px;z-index:100;padding:12px;background:var(--brand);color:white;transform:translateY(-180%)}
+.skip{position:fixed;top:12px;left:12px;z-index:100;padding:12px;background:var(--brand);color:#111111;transform:translateY(-180%)}
 .skip:focus{transform:none}
 .header{padding-block:23px;border-bottom:1px solid var(--line)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;flex-wrap:wrap}
@@ -135,10 +135,10 @@ address{font-style:normal;font-size:14px}
 .footer-bottom{margin-top:31px;padding-top:21px;border-top:1px solid var(--line);display:grid;gap:18px}
 .footer-notice{font-size:11px;line-height:1.75;color:var(--muted);max-width:90ch}
 .footer-credit{font-size:11px;color:var(--muted)}
-.floating-book{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));right:18px;z-index:20;box-shadow:0 5px 20px #29252819;white-space:nowrap}
+.floating-book{position:fixed;bottom:max(16px,env(safe-area-inset-bottom));right:18px;z-index:20;box-shadow:0 5px 20px #00000066;white-space:nowrap}
 .whatsapp-icon{width:21px;height:21px;flex:0 0 21px;fill:currentColor}
 dialog{color:var(--ink);background:var(--bg);border:1px solid var(--line);padding:30px;width:calc(100% - 36px);max-width:470px;max-height:90dvh;overflow:auto}
-dialog::backdrop{background:#201b20b8}
+dialog::backdrop{background:#000000b8}
 dialog h2{font-size:29px;margin-bottom:18px}
 dialog p{font-size:14px;color:var(--muted)}
 .dialog-close{min-height:44px;padding:9px 17px;background:transparent;border:1px solid var(--line);margin-top:22px;font-size:13px}
