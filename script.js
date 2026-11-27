@@ -58,7 +58,7 @@ const CONFIG = {
 
     hero: {
       location: "Lagoa Seca · Juazeiro do Norte, CE",
-      title: "Cabelo, unhas\ne beleza em Lagoa Seca.",
+      title: "Beleza e sofisticação em cada experiência",
       text: "Do corte à maquiagem, escolha seu cuidado e converse com a equipe.",
       cta: "Agendar pelo WhatsApp",
       note: "Segunda a sábado, das 8h às 18h."
